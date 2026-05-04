@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma Santhe Ledger</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">ನಮ್ಮ ಸಂತೆ Ledger</string>
+    <string name="total_outstanding">Total Outstanding (ಉಧಾರಿ)</string>
+    <string name="customers_label">Customers</string>
+    <string name="search_customers">Search customers…</string>
+    <string name="no_customers_title">No customers yet!</string>
+    <string name="no_customers_subtitle">Add your first customer to get started</string>
+    <string name="add_first_customer">Add First Customer</string>
+
+    <!-- Quick Entry Screen -->
+    <string name="select_customer">Select Customer / ಗ್ರಾಹಕ ಆರಿಸಿ</string>
+    <string name="new_customer">+ New Customer</string>
+    <string name="add_customer">Add Customer</string>
+    <string name="customer_name">Customer Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="what_did_you_sell">What did you sell? / ಏನು ಮಾರಿದಿರಿ?</string>
+    <string name="add_udari">Add Udari / ಉಧಾರಿ ಸೇರಿಸಿ</string>
+    <string name="record_payment">Record Payment / ಹಣ ಸ್ವೀಕರಿಸಿ</string>
+    <string name="enter_amount">Enter amount</string>
+    <string name="saved">Saved! / ಉಳಿಸಲಾಗಿದೆ</string>
+    <string name="error_empty_amount">Enter amount</string>
+    <string name="error_empty_name">Enter customer name</string>
+    <string name="step_amount_entry">Amount Entry</string>
+
+    <!-- Customer Ledger Screen -->
+    <string name="due_label">Due: ₹%1$s</string>
+    <string name="settled_label">Settled ✓</string>
+    <string name="net_balance">Net Balance</string>
+    <string name="total_udari">Total Udari</string>
+    <string name="total_paid">Total Paid</string>
+    <string name="send_whatsapp_reminder">Send WhatsApp Reminder</string>
+    <string name="delete_customer">Delete Customer</string>
+    <string name="delete_transaction">Delete Transaction</string>
+    <string name="delete_confirm_title">Confirm Delete</string>
+    <string name="delete_confirm_message">Are you sure you want to delete this?</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="whatsapp_not_found">WhatsApp not found</string>
+
+    <!-- Daily Summary Screen -->
+    <string name="daily_summary">Daily Summary</string>
+    <string name="todays_sales">Today\'s Sales / ಇಂದಿನ ಮಾರಾಟ</string>
+    <string name="collected">Collected / ಸ್ವೀಕರಿಸಿದ</string>
+    <string name="pending">Pending / ಬಾಕಿ</string>
+    <string name="share_summary">Share Summary</string>
+    <string name="share_report_title">ಇಂದಿನ ಸಂತೆ ವರದಿ 📊</string>
+    <string name="share_sales">ಮಾರಾಟ: ₹%1$s</string>
+    <string name="share_collected">ಸ್ವೀಕರಿಸಿದ: ₹%1$s</string>
+    <string name="share_pending">ಬಾಕಿ: ₹%1$s</string>
+
+    <!-- Proverbs -->
+    <string name="proverb_1">ವ್ಯಾಪಾರ ಮಾಡು, ಉಪಕಾರ ಮಾಡು 🙏</string>
+    <string name="proverb_2">ಸಂತೆಗೆ ಮುಂಚೆ ಸಿದ್ಧತೆ ಮಾಡು 📦</string>
+    <string name="proverb_3">ಲೆಕ್ಕ ಇಟ್ಟರೆ ಲಾಭ ಕಟ್ಟಿಟ್ಟ ಬುತ್ತಿ 📒</string>
+    <string name="proverb_4">ಕಾಸು ಕಾಸು ಸೇರಿ ಕೋಟಿ ಆಗುತ್ತದೆ 💰</string>
+    <string name="proverb_5">ನಂಬಿಕೆಯೇ ವ್ಯಾಪಾರದ ಬಂಡವಾಳ 🤝</string>
+
+    <!-- General -->
+    <string name="error_generic">Something went wrong</string>
+    <string name="rupee_symbol">₹</string>
+</resources>
